@@ -1,0 +1,6 @@
+To run the project run main.py
+Change the file path in main.py to a different csv file to change the input
+alternatively import planner and call Planner with a file path to a input csv file
+the file is space separated with newlines between rows just like the example
+the program was written and tested in visual studio code with pyton 3.14
+the planned stages will be printed in the console window
